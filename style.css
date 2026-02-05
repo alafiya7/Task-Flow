@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at center, #1e293b, #0f172a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 40px;
+    width: 95%;
+    max-width: 450px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+#main-heading {
+    color: white;
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+#main-heading span { color: #3b82f6; text-shadow: 0 0 15px rgba(59, 130, 246, 0.5); }
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#Todo-input, #Todo-date {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 15px;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#Todo-input:focus {
+    border-color: #3b82f6;
+    background: rgba(15, 23, 42, 0.8);
+}
+
+.btn-add {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+}
+
+.Todo-container {
+    margin-top: 25px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.todo-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-left: 4px solid #3b82f6;
+    animation: slideIn 0.4s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.todo-info { display: flex; flex-direction: column; }
+.todo-text { color: white; font-size: 15px; }
+.todo-date { color: #94a3b8; font-size: 12px; }
+
+.btn-done {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-done:hover { background: #059669; transform: rotate(3deg); }
